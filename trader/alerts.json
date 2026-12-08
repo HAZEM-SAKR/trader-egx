@@ -1,0 +1,71 @@
+{
+  "rules": [
+    {
+      "id": "opening-bell",
+      "type": "opening_bell"
+    },
+    {
+      "id": "comi.ca-below-122.30",
+      "symbol": "COMI.CA",
+      "type": "below",
+      "price": 122.3,
+      "note": "dip -3% vs 126.11"
+    },
+    {
+      "id": "comi.ca-above-136.20",
+      "symbol": "COMI.CA",
+      "type": "above",
+      "price": 136.2,
+      "note": "target +8% vs 126.11"
+    },
+    {
+      "id": "comi.ca-stop-118.55",
+      "symbol": "COMI.CA",
+      "type": "stop",
+      "price": 118.55,
+      "note": "stop -6% vs 126.11"
+    },
+    {
+      "id": "tmgh.ca-below-88",
+      "symbol": "TMGH.CA",
+      "type": "below",
+      "price": 88.0,
+      "note": "dip -3% vs 90.70"
+    },
+    {
+      "id": "tmgh.ca-above-98",
+      "symbol": "TMGH.CA",
+      "type": "above",
+      "price": 98.0,
+      "note": "target +8% vs 90.70"
+    },
+    {
+      "id": "tmgh.ca-stop-85.25",
+      "symbol": "TMGH.CA",
+      "type": "stop",
+      "price": 85.25,
+      "note": "stop -6% vs 90.70"
+    },
+    {
+      "id": "swdy.ca-below-112.40",
+      "symbol": "SWDY.CA",
+      "type": "below",
+      "price": 112.4,
+      "note": "dip -3% vs 115.87"
+    },
+    {
+      "id": "swdy.ca-above-125.15",
+      "symbol": "SWDY.CA",
+      "type": "above",
+      "price": 125.15,
+      "note": "target +8% vs 115.87"
+    },
+    {
+      "id": "swdy.ca-stop-108.90",
+      "symbol": "SWDY.CA",
+      "type": "stop",
+      "price": 108.9,
+      "note": "stop -6% vs 115.87"
+    }
+  ]
+}

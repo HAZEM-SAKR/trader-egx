@@ -1,0 +1,21 @@
+{
+  "source": "EGX 3-stock mechanical starter plan (3 sectors; user-editable, not financial advice)",
+  "as_of": "2026-12-08",
+  "weights": [
+    {
+      "ticker": "COMI.CA",
+      "name": "Commercial International Bank",
+      "weight": 33.34
+    },
+    {
+      "ticker": "TMGH.CA",
+      "name": "Talaat Moustafa Group",
+      "weight": 33.33
+    },
+    {
+      "ticker": "SWDY.CA",
+      "name": "Elsewedy Electric",
+      "weight": 33.33
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+*.env
+trader/portfolio.json
+trader/orders.json
+trader/state/broker.json
+trader/state/risk.json
+trader/state/tax.json
