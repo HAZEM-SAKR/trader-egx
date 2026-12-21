@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20T13:02:41Z",
+  "as_of": "2026-12-21T16:39:07Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
   "prices": {
